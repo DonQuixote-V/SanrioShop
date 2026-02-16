@@ -1,0 +1,89 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanrio Pre-Order - Contact</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body data-page="contact">
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Sanrio Pre-Order</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-route="index.html">Home</a>
+        <a href="products.html" data-route="products.html">Products</a>
+        <a href="howto.html" data-route="howto.html">How to Order</a>
+        <a href="reviews.html" data-route="reviews.html">Reviews</a>
+        <a href="contact.html" data-route="contact.html">Contact</a>
+      </div>
+      <div class="nav-tools">
+        <form class="global-search js-global-search" aria-label="Search products">
+          <input type="search" name="q" placeholder="Search products..." />
+        </form>
+        <button class="icon-btn js-account-btn" aria-label="Account">👤</button>
+        <button class="icon-btn js-cart-btn" aria-label="Cart">🛒<span class="cart-bubble js-cart-count">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="page-heading reveal">
+      <p class="eyebrow">Stay Connected</p>
+      <h1>Contact</h1>
+      <p class="muted">ติดต่อทีมงานผ่านฟอร์มหรือช่องทางโซเชียลด้านขวา</p>
+    </div>
+
+    <div class="contact-wrap">
+      <form class="contact-form reveal">
+        <label>ชื่อ<input type="text" placeholder="Your name" /></label>
+        <label>อีเมล<input type="email" placeholder="you@example.com" /></label>
+        <label>หัวข้อ<select><option>สอบถามสินค้า</option><option>แจ้งปัญหา</option><option>คำแนะนำ</option></select></label>
+        <label>ข้อความ<textarea rows="5" placeholder="Message..."></textarea></label>
+        <button type="button" class="btn btn-primary js-contact-send">ส่งข้อความ</button>
+      </form>
+
+      <div class="contact-info reveal">
+        <h3>ช่องทางติดต่อ</h3>
+        <p>Email: support@sanriopreorder.com</p>
+        <p>Line: @sanrio-preorder</p>
+        <p>Facebook: Sanrio Pre-Order</p>
+        <p>Mon - Fri, 10:00 - 18:00</p>
+
+        <div class="social-icons">
+          <a class="social-link" href="#" aria-label="LINE" title="LINE">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M12 3C6.5 3 2 6.8 2 11.5c0 4.1 3.4 7.5 7.9 8.3l-.8 2.9c-.1.3.2.6.5.4l3.4-2.6h.1c5.5 0 10-3.8 10-8.5S17.5 3 12 3Z" stroke="currentColor" stroke-width="1.7"/><path d="M8 10.3v3.5M10.5 10.3v3.5M13 10.3v3.5h2.4M17.4 10.3H15v3.5h2.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/></svg>
+          </a>
+          <a class="social-link" href="#" aria-label="Facebook" title="Facebook">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><path d="M14 8h2V5h-2c-2.2 0-4 1.8-4 4v2H8v3h2v5h3v-5h2.2l.8-3H13V9c0-.6.4-1 1-1Z" fill="currentColor"/></svg>
+          </a>
+          <a class="social-link" href="#" aria-label="Instagram" title="Instagram">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="5" stroke="currentColor" stroke-width="1.7"/><circle cx="12" cy="12" r="3.2" stroke="currentColor" stroke-width="1.7"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+
+    <section class="section">
+      <h2 class="reveal">FAQ การติดต่อ</h2>
+      <div class="faq-grid">
+        <article class="faq-card reveal"><h3>ตอบกลับภายในกี่ชั่วโมง?</h3><p>โดยเฉลี่ยไม่เกิน 24 ชั่วโมงทำการ</p></article>
+        <article class="faq-card reveal"><h3>รับออเดอร์ทางแชตไหม?</h3><p>สามารถสอบถามสถานะและรายละเอียดสินค้าได้ผ่านทุกช่องทาง</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Sanrio Pre-Order</p>
+      <p>© 2026 Sanrio Pre-Order</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>

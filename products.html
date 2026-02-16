@@ -1,0 +1,115 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanrio Pre-Order - Products</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body data-page="products">
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Sanrio Pre-Order</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-route="index.html">Home</a>
+        <a href="products.html" data-route="products.html">Products</a>
+        <a href="howto.html" data-route="howto.html">How to Order</a>
+        <a href="reviews.html" data-route="reviews.html">Reviews</a>
+        <a href="contact.html" data-route="contact.html">Contact</a>
+      </div>
+      <div class="nav-tools">
+        <form class="global-search js-global-search" aria-label="Search products">
+          <input type="search" name="q" placeholder="Search products..." />
+        </form>
+        <button class="icon-btn js-account-btn" aria-label="Account">👤</button>
+        <button class="icon-btn js-cart-btn" aria-label="Cart">🛒<span class="cart-bubble js-cart-count">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="page-heading reveal">
+      <p class="eyebrow">Product Collection</p>
+      <h1>Products</h1>
+      <p class="muted">เลือกสินค้าที่ชอบด้วยระบบกรองที่ใช้ง่าย พร้อมดูรายละเอียดและเพิ่มลงตะกร้าได้ทันที</p>
+      <div class="inline-list tiny-text">
+        <span>สินค้าทั้งหมด: <strong id="productCount">0</strong></span>
+      </div>
+    </div>
+
+    <section class="filter-bar" id="filterBar">
+      <div class="filter-row">
+        <input id="searchInput" type="search" placeholder="ค้นหาสินค้า..." />
+        <div class="chips" id="characterChips"></div>
+      </div>
+      <div class="filter-row">
+        <div class="price-range">
+          <label>Min <input id="minPrice" type="number" min="0" step="10" value="0" /></label>
+          <label>Max <input id="maxPrice" type="number" min="0" step="10" value="500" /></label>
+        </div>
+        <select id="sortSelect">
+          <option value="recommended">แนะนำ</option>
+          <option value="price-asc">ราคาต่ำไปสูง</option>
+          <option value="price-desc">ราคาสูงไปต่ำ</option>
+          <option value="name-asc">ชื่อ A-Z</option>
+          <option value="ship-asc">ส่งไวสุด</option>
+        </select>
+        <label class="toggle"><input id="limitedOnly" type="checkbox" /><span>Limited only</span></label>
+      </div>
+    </section>
+
+    <section>
+      <div class="product-grid" id="productGrid"></div>
+    </section>
+
+    <section class="section">
+      <div class="faq-grid">
+        <article class="faq-card reveal"><h3>วิธีเช็กสต็อก</h3><p>สินค้าพร้อมพรีออเดอร์จะแสดงราคาและรายละเอียดครบในหน้าการ์ด</p></article>
+        <article class="faq-card reveal"><h3>ต้องชำระทันทีไหม?</h3><p>สามารถตรวจสอบยอดมัดจำและสรุปรายการในขั้นตอน checkout ได้</p></article>
+      </div>
+    </section>
+  </main>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer-header">
+      <h2>Cart</h2>
+      <button class="icon-btn" id="closeCartBtn" aria-label="Close cart">✕</button>
+    </div>
+    <div class="drawer-body" id="cartItems"></div>
+    <div class="drawer-footer">
+      <p>Total: <strong id="cartTotal">฿0</strong></p>
+      <button class="btn btn-primary" id="checkoutBtn">Checkout</button>
+    </div>
+  </aside>
+  <div class="backdrop" id="drawerBackdrop"></div>
+
+  <div class="modal" id="productModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="icon-btn modal-close" id="closeProductModal" aria-label="Close">✕</button>
+      <div id="productModalContent"></div>
+    </div>
+  </div>
+
+  <div class="modal" id="checkoutModal" aria-hidden="true">
+    <div class="modal-card">
+      <button class="icon-btn modal-close" id="closeCheckoutModal" aria-label="Close">✕</button>
+      <div id="checkoutContent"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Sanrio Pre-Order</p>
+      <p>© 2026 Sanrio Pre-Order</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+  <script src="assets/js/productsData.js"></script>
+  <script src="assets/js/productsPage.js"></script>
+</body>
+</html>

@@ -1,0 +1,84 @@
+﻿<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sanrio Pre-Order - How to Order</title>
+  <link rel="stylesheet" href="assets/css/styles.css" />
+  <link rel="stylesheet" href="assets/css/components.css" />
+</head>
+<body data-page="howto">
+  <header class="site-header">
+    <nav class="navbar container">
+      <a class="brand" href="index.html">Sanrio Pre-Order</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      <div class="nav-links" id="navLinks">
+        <a href="index.html" data-route="index.html">Home</a>
+        <a href="products.html" data-route="products.html">Products</a>
+        <a href="howto.html" data-route="howto.html">How to Order</a>
+        <a href="reviews.html" data-route="reviews.html">Reviews</a>
+        <a href="contact.html" data-route="contact.html">Contact</a>
+      </div>
+      <div class="nav-tools">
+        <form class="global-search js-global-search" aria-label="Search products">
+          <input type="search" name="q" placeholder="Search products..." />
+        </form>
+        <button class="icon-btn js-account-btn" aria-label="Account">👤</button>
+        <button class="icon-btn js-cart-btn" aria-label="Cart">🛒<span class="cart-bubble js-cart-count">0</span></button>
+      </div>
+    </nav>
+  </header>
+
+  <main class="container section">
+    <div class="page-heading reveal">
+      <p class="eyebrow">Guide</p>
+      <h1>How to Order</h1>
+      <p class="muted">ขั้นตอนสั่งซื้อแบบพรีออเดอร์ ตั้งแต่เลือกสินค้าไปจนถึงยืนยันคำสั่งซื้อ</p>
+    </div>
+
+    <div class="steps">
+      <article class="step-card reveal"><span>1</span><h3>เลือกสินค้า</h3><p>เข้า Products แล้วใช้ตัวกรองเพื่อหาสินค้าที่ต้องการอย่างรวดเร็ว</p></article>
+      <article class="step-card reveal"><span>2</span><h3>ดูรายละเอียด</h3><p>กด Details เพื่อเปิด modal ดูรูปเพิ่มเติม ราคา มัดจำ และวันส่งโดยประมาณ</p></article>
+      <article class="step-card reveal"><span>3</span><h3>เพิ่มลงตะกร้า</h3><p>กด Add to Cart แล้วเปิด Cart Drawer เพื่อปรับจำนวนสินค้า</p></article>
+      <article class="step-card reveal"><span>4</span><h3>Checkout</h3><p>กด Checkout เพื่อกรอกข้อมูลผู้รับและยืนยันคำสั่งซื้อ</p></article>
+    </div>
+
+    <section class="section">
+      <h2 class="reveal">Order Policy</h2>
+      <div class="policy-grid">
+        <article class="policy-card reveal"><h3>Deposit</h3><p>มัดจำถูกแสดงในทุกสินค้าเพื่อช่วยวางแผนงบก่อนยืนยันออเดอร์</p></article>
+        <article class="policy-card reveal"><h3>ETA Shipping</h3><p>ทุกชิ้นมีช่วงเวลาจัดส่งโดยประมาณตามรายการสินค้า</p></article>
+        <article class="policy-card reveal"><h3>Order Confirm</h3><p>หลังกดยืนยัน ระบบจะอัปเดตสถานะคำสั่งซื้อให้ทันที</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="reveal">Tips</h2>
+      <div class="perks-grid">
+        <article class="perk-card reveal"><h3>ใช้ Search บน Navbar</h3><p>พิมพ์ชื่อสินค้าแล้ว Enter จะพาไปหน้า products พร้อม query อัตโนมัติ</p></article>
+        <article class="perk-card reveal"><h3>ดูแท็ก Limited</h3><p>เปิดสวิตช์ Limited only เพื่อโฟกัสสินค้าพิเศษได้ทันที</p></article>
+        <article class="perk-card reveal"><h3>เช็กยอดในตะกร้า</h3><p>กดไอคอนตะกร้าเพื่อดูยอดรวมและปรับจำนวนได้สะดวก</p></article>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2 class="reveal">FAQ</h2>
+      <div class="faq-grid">
+        <article class="faq-card reveal"><h3>ต้องสมัครสมาชิกไหม?</h3><p>สามารถเลือกสินค้าและจัดการตะกร้าได้ทันที</p></article>
+        <article class="faq-card reveal"><h3>มีแจ้งระยะเวลาส่งไหม?</h3><p>มีระบุไว้ในทุกสินค้าเพื่อให้วางแผนรับของได้ง่าย</p></article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>Sanrio Pre-Order</p>
+      <p>© 2026 Sanrio Pre-Order</p>
+    </div>
+  </footer>
+
+  <script src="assets/js/storage.js"></script>
+  <script src="assets/js/ui.js"></script>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
